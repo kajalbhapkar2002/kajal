@@ -1,0 +1,13 @@
+#type casting 
+a=2
+b=2.2
+c=3
+#convert integer to float
+A=(float(a))
+#convert floate to integer
+B=(int(b))
+#convert complex to int
+C=(float(c))
+print(type(A))
+print(type(B))
+print(type(C))
